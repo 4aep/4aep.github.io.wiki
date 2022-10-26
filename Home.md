@@ -2,10 +2,6 @@ Welcome to the 4aep.github.io wiki!
 
 # testing github wiki 
 
-## does it show heading
+Here is a simple footnote[^1]. With some additional text after it.
 
-O wpmder wjat [^1]
-
-[^1]: numa numa 
-
-# another heading
+[^1]: My reference.
